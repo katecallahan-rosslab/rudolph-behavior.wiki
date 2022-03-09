@@ -21,3 +21,10 @@ Here is a zoomed in image of the measurements of the smaller pieces on either si
 Here is the design for the lid which may be placed on top of the dark side of the chamber, demarcated by the light dark divider.
 <img width="966" alt="lightdark_lid_2D_measurements" src="https://user-images.githubusercontent.com/95303888/157549716-17fb3a49-8100-4588-b340-fdd7f0b1e431.png">
 
+**3 Chamber Pieces Inside Open Field Box**
+Here is what the 3 chamber box will look like with the open-field box and 2 3 chamber pieces (gray)
+<img width="417" alt="3 chamber" src="https://user-images.githubusercontent.com/95303888/157554791-e90e083a-26b1-4965-8f69-e562c72ce912.png">
+
+**Light Dark Pieces Inside Open Field Box**
+Here is what the light dark box will look like with the open-field box and the light dark divider (gray)
+<img width="435" alt="light dark" src="https://user-images.githubusercontent.com/95303888/157554792-017b515d-a73d-4d37-989d-9e7f2444ae48.png">
